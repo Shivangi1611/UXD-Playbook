@@ -1,0 +1,42 @@
+.features {
+  display: flex;
+  align-items: center;
+  padding: 4rem 0 0 0;
+  width: 100%;
+}
+
+.uxdTitles {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+}
+
+.uxdButtonGroup {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.sectionTitleWithLogo {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  line-height: 36px;
+}
+
+.polymerLogo {
+  height: 40px;
+  width: 40px;
+  aspect-ratio: 1/1;
+  background: url("../../../../static/logo/PolymerLogo.svg") transparent 100% /
+    cover no-repeat;
+  mix-blend-mode: screen;
+}
+
+.divider {
+  width: 800px;
+  height: 1px;
+  background: #404756;
+  margin: 4rem auto;
+}

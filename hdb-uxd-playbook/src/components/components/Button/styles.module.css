@@ -1,0 +1,32 @@
+.uxdButtonPrimary {
+  display: flex;
+  padding: 10px 30px;
+  justify-content: center;
+  align-items: center;
+  align-self: stretch;
+  border-radius: 100px;
+  background-color: #58c4dc;
+  color: #1b1b1d;
+  border-style: none;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: 0.1px;
+}
+
+.uxdButtonSecondary {
+  display: flex;
+  padding: 10px 30px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  align-self: stretch;
+  border-radius: 100px;
+  border: 1px solid #4e5668;
+  background-color: transparent;
+  color: #58c4dc;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: 0.1px;
+}

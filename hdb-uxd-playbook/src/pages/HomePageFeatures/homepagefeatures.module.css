@@ -1,0 +1,36 @@
+.features {
+  display: flex;
+  align-items: center;
+  padding: 2rem 0;
+  width: 100%;
+}
+
+.featureSvg {
+  height: 200px;
+  width: 200px;
+}
+
+.headingH2 {
+  font-size: 2.5rem;
+}
+
+.headingH2HDBDigiSvc {
+  background: linear-gradient(271deg, #749cd1 0.28%, #ed4183 77.7%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.uxdHomePageButton {
+  display: flex;
+  padding: 10px 20px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  flex: 1 0 0;
+  align-self: stretch;
+  border-radius: 100px;
+  background-color: #58c4dc;
+  color: #1b1b1d;
+  border-style: none;
+}
