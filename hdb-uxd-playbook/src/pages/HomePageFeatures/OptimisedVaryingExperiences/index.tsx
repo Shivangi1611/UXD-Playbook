@@ -3,11 +3,11 @@ import clsx from "clsx";
 import PolymerImg from "../../../../static/images/Polymer-desktop-homepage.svg";
 import BiomeImg from "../../../../static/images/Biome-desktop-homepage.svg";
 import BiomeLogo from "../../../../static/logo/BiomeLogo.svg";
-import UxdButton from "@site/src/components/components/Button";
+import UxdButton from "@site/src/components/Button";
 import Section, {
   SectionTitle,
   SectionDescription,
-} from "@site/src/components/components/Section";
+} from "@site/src/components/Section";
 
 function OptimisedVaryingExperiences() {
   return (

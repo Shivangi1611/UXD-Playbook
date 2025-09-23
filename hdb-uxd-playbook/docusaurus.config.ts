@@ -1,6 +1,7 @@
 import { themes as prismThemes } from "prism-react-renderer";
 import type { Config } from "@docusaurus/types";
 import type * as Preset from "@docusaurus/preset-classic";
+import StorybookLogo from "./static/logo/storybook-nav-logo.svg";
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
@@ -43,10 +44,8 @@ const config: Config = {
       {
         docs: {
           sidebarPath: "./sidebars.ts",
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
-          editUrl:
-            "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/",
+          showLastUpdateTime: true,
+          showLastUpdateAuthor: false,
         },
         blog: {
           showReadingTime: true,
@@ -143,6 +142,7 @@ const config: Config = {
         {
           href: "https://wog.sgts.gitlab-dedicated.site/hdb/appengine/hdb-innersource/biome-v2.0/?path=/docs/getting-started-setting-up--docs",
           "aria-label": "GitHub repository",
+          html: '<img src="/logo/storybook-nav-logo.svg" alt="Storybook" class="navbar-storybook-link" />',
           position: "right",
           className: "navbar-storybook-link",
         },

@@ -45,9 +45,9 @@ export const SectionDescription = ({
   children?: React.ReactNode;
   className?: string;
 }) => {
-  return <p className={clsx(styles.description, className)}>{children}</p>;
+  return <div className={clsx(styles.description, className)}>{children}</div>;
 };
-SectionDescription.displayName = "SectionTitle.Description";
-SectionTitle.Description = SectionDescription;
+SectionDescription.displayName = "Section.Description";
+Section.Description = SectionDescription;
 
 export default Section;

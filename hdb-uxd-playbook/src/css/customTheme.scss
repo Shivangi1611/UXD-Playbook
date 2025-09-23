@@ -471,9 +471,9 @@ hr {
 
 html[data-theme="dark"] {
   .markdown {
-    a {
-      @extend %link-style-dark;
-    }
+    // a {
+    //   @extend %link-style-dark;
+    // }
 
     blockquote {
       code {
@@ -665,8 +665,8 @@ a[class*="tagRegular"] {
   }
 
   .navbar__inner {
-    max-width: 1360px;
-    margin: 0 auto;
+    max-width: 100%;
+    margin: 0 20px;
   }
 
   .navbar__title {
@@ -704,6 +704,14 @@ a[class*="tagRegular"] {
     }
   }
 
+  .navbar-vertical-divider {
+    width: 1px;
+    height: 40px;
+    background: #7f8497;
+  }
+  .navbar-storybook-link {
+    margin: 0 0 -5px 0;
+  }
   .dropdown > .navbar__link:after {
     margin-left: 8px;
     top: 1px;

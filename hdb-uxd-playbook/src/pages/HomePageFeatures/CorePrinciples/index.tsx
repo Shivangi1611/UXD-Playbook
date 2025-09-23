@@ -1,8 +1,8 @@
-import UxdCard from "@site/src/components/components/Card";
+import UxdCard from "@site/src/components/Card";
 import Section, {
   SectionTitle,
   SectionDescription,
-} from "@site/src/components/components/Section";
+} from "@site/src/components/Section";
 import ConsistentLogo from "../../../../static/logo/CorePrincipleConsistentlogo.svg";
 import EfficientLogo from "../../../../static/logo/CorePrincipleEfficientlogo.svg";
 import OrderLogo from "../../../../static/logo/CorePrincipleOrderlogo.svg";

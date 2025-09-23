@@ -19,7 +19,7 @@ const guidesData = [
   },
 ];
 
-export const GettingStarted = () => {
+export const UxdGettingStarted = () => {
   return (
     <div className={styles.container}>
       <p className={styles.introText}>
@@ -68,4 +68,4 @@ export const GettingStarted = () => {
   );
 };
 
-export default GettingStarted;
+export default UxdGettingStarted;

@@ -5,9 +5,12 @@ import ForDeveloperLogo from "../../../../static/logo/fordeveloper-card-logo.svg
 import ForProductOwnerLogo from "../../../../static/logo/forproduct-owner-card-logo.svg";
 import styles from "./styles.module.css";
 import clsx from "clsx";
-import UxdButton from "@site/src/components/components/Button";
-import UxdCard from "@site/src/components/components/Card";
-import Section, { SectionTitle } from "@site/src/components/components/Section";
+import UxdButton from "@site/src/components/Button";
+import UxdCard from "@site/src/components/Card";
+import Section, {
+  SectionTitle,
+  SectionDescription,
+} from "@site/src/components/Section";
 
 function HDBDigiServices() {
   return (
@@ -22,12 +25,16 @@ function HDBDigiServices() {
             <SectionTitle coloredTitle>HDB Digital Services</SectionTitle>
           </div>
 
-          <SectionTitle.Description>
+          <Section.Description>
             Our Polymer and Biome design systems offer user interface guidelines
             and front-end components for building intuitive user experiences for
             the diverse HDB digital services.
-            <UxdButton variant="primary">Get Started</UxdButton>
-          </SectionTitle.Description>
+          </Section.Description>
+          <UxdButton variant="primary">
+            <a href="/docs/introduction" className={styles.uxdButtonLink}>
+              Get Started
+            </a>
+          </UxdButton>
         </div>
       </div>
 

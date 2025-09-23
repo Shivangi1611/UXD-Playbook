@@ -1,0 +1,19 @@
+.lastUpdated {
+  margin-top: 0.2rem;
+  font-style: italic;
+  font-size: smaller;
+}
+
+small {
+  display: none;
+}
+
+.lastUpdatedContainer {
+  justify-content: flex-end;
+}
+
+@media (min-width: 997px) {
+  .lastUpdated {
+    text-align: end;
+  }
+}

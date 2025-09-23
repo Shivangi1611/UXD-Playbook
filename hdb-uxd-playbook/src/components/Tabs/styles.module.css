@@ -1,0 +1,82 @@
+.tabs {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.tabsContainer {
+  display: flex;
+  white-space: nowrap;
+  overflow-x: hidden;
+  border-bottom: 1px solid #282c34;
+}
+
+.tabItem {
+  background: none;
+  color: inherit;
+  border: none;
+  outline: inherit;
+  font-weight: 500;
+  font-size: 1.125rem;
+  line-height: normal;
+  position: relative;
+  padding: 1.25rem 1.5rem;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.tabLabelActive {
+  font-weight: 700;
+  border-bottom: 3px solid #06bcee;
+}
+
+.tabLabel {
+  flex: 1;
+  padding: 10px;
+  text-align: center;
+  cursor: pointer;
+  background: none;
+  border: none;
+  outline: none;
+  color: #666;
+  font-size: 14px;
+  transition: color 0.3s, border-bottom 0.3s;
+}
+
+.tabLabel:hover {
+  color: #007bff;
+}
+
+.tabsPanelWithTitleContainer {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.tabPanel {
+  margin-top: 2rem;
+}
+
+.panelTitleContainer {
+  display: flex;
+  height: 64px;
+  padding: 10px 22px;
+  align-items: center;
+  align-self: stretch;
+  background: #20232a;
+  border-radius: 8px 8px 0 0;
+}
+
+.panelTitle {
+  color: #7f8497;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.panelContent {
+  padding: 26px 22px;
+  align-items: center;
+  align-self: stretch;
+  background: #282c34;
+}
